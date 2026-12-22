@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Hey, I'm Darshan. Curious mind, creative technologist, always building."/>
+<img src="./hero.svg" width="100%" alt="Hey, I'm Darshan. Curious mind, creative technologist, always building."/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-darshanr--codespace-181717?style=for-the-badge&logo=github)](https://github.com/darshanr-codespace)
 ![Profile views](https://komarev.com/ghpvc/?username=darshanr-codespace&style=for-the-badge&color=6C63FF)
@@ -18,7 +18,7 @@
 
 ## 🪐 Things I like exploring
 
-<img src="./assets/explore.svg" width="100%" alt="AI and ML, 3D and animation, Linux, development, design, and building"/>
+<img src="./explore.svg" width="100%" alt="AI and ML, 3D and animation, Linux, development, design, and building"/>
 
 ## 🧪 Currently curious about
 
@@ -63,6 +63,6 @@
 
 <br/><br/>
 
-<img src="./assets/footer.svg" width="100%" alt="Stay curious. Keep creating."/>
+<img src="./footer.svg" width="100%" alt="Stay curious. Keep creating."/>
 
 </div>
